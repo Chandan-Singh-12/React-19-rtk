@@ -1,0 +1,132 @@
+/* Container styling */
+.card-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header section */
+.card-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.card-header h2 {
+  font-size: 1.8rem;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Card item layout */
+.card-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #fafafa;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+}
+
+.card-item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Item details */
+.item-info {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.item-info img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.item-detail {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.item-detail h3 {
+  font-size: 1.2rem;
+  color: #222;
+  margin: 0;
+}
+
+.item-detail p {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0;
+}
+
+/* Action section */
+.item-action {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #28a745;
+}
+
+/* Button styling */
+.btn {
+  background-color: #ff5a5f;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e0484d;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .item-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .item-action {
+    align-items: flex-start;
+  }
+
+  .card-item {
+    padding: 12px;
+  }
+}
+.card-footer{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #888;
+}
